@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cadastro</title>
+    <link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+    <header>
+
+
+    </header>
+    <main>
+        <section class="cadastro-section">
+            <h2>Cadastro</h2>
+            <form method="post" action="enviaparabancodedados.php" class="cadastro">
+                <fieldset>
+                    <legend>Dados Pessoais</legend>
+
+                    <label for="nome">Nome Completo:</label>
+                    <input type="text" id="nome" name="nome" required>
+
+                    <label for="email">E-mail:</label>
+                    <input type="email" id="email" name="email" required>
+
+                    <label for="telefone">Telefone:</label>
+                    <input type="tel" id="telefone" name="telefone" required>
+
+                    <label for="data">Data de Nascimento:</label>
+                    <input type="date" id="data" name="data" required>
+
+                    <label for="senha">Senha:</label>
+                    <input type="password" id="senha" name="senha" required>
+
+                    <label for="confsenha">Confirme a senha:</label>
+                    <input type="password" id="confsenha" name="confsenha" required>
+                </fieldset>
+
+                <fieldset>
+                    <legend>Jogos de Interesse</legend>
+
+                    
+                    <select name="jogo" id="jogo" required>
+                        <option value="">Selecione um jogo</option>
+                        <option value="gta">GTA V</option>
+                        <option value="witcher">The Witcher 3</option>
+                        <option value="overwatch">Overwatch 2</option>
+                        <option value="valorant">Valorant</option>
+                    </select>
+                    <select name="jogo" id="jogo" required>
+                        <option value="">Selecione um jogo</option>
+                        <option value="gta">GTA V</option>
+                        <option value="witcher">The Witcher 3</option>
+                        <option value="overwatch">Overwatch 2</option>
+                        <option value="valorant">Valorant</option>
+                    </select>
+                    <select name="jogo" id="jogo" required>
+                        <option value="">Selecione um jogo</option>
+                        <option value="gta">GTA V</option>
+                        <option value="witcher">The Witcher 3</option>
+                        <option value="overwatch">Overwatch 2</option>
+                        <option value="valorant">Valorant</option>
+                    </select>
+                    <br>
+                    <br>
+                    <label>Console Preferido</label>
+                    <div class="radio-group">
+                        <input type="radio" id="xbox" name="console" value="xbox">
+                        <label for="online">X-Box One</label>
+
+                        <input type="radio" id="playstation" name="console" value="playstation">
+                        <label for="presencial">Playstation 5</label>
+
+                        <input type="radio" id="nintendo" name="console" value="nintendo">
+                        <label for="hibrido">Nintendo Switch</label>
+
+                        <input type="radio" id="pc" name="console" value="pc">
+                        <label for="hibrido">PC</label>
+                    </div>
+
+
+                </fieldset>
+
+                <fieldset>
+                    <legend>Lojas Mais Visitadas</legend>
+                    <br>
+                    
+                    <div class="checkbox-group">
+                        <input type="checkbox" id="steam" name="lojas" value="steam">
+                        <label for="manha">Steam</label>
+
+                        <input type="checkbox" id="epic" name="lojas" value="epic">
+                        <label for="tarde">Epic Games</label>
+
+                        <input type="checkbox" id="nuuvem" name="lojas" value="nuuvem">
+                        <label for="noite">Nuuvem</label>
+                    </div>
+                    
+                    
+
+                </fieldset>
+                <br>
+                <div class="botoes">
+                    <button type="submit">Cadastrar</button>
+                    <button type="reset">Limpar</button>
+                </div>
+
+            </form>
+
+
+        </section>
+
+    </main>
+
+    <footer>
+        <p>&copy; 2025 Gabriel Emmerick. Todos os direitos reservados.</p>
+    </footer>
+</body>
+</html>
